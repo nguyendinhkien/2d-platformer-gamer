@@ -1,0 +1,246 @@
+[gd_scene load_steps=8 format=4 uid="uid://c5y4n24gr8hq4"]
+
+[ext_resource type="Texture2D" uid="uid://cesh54qdbycrq" path="res://Green.png" id="1_sugp2"]
+[ext_resource type="Texture2D" uid="uid://cjxsoapae1513" path="res://Terrain (16x16).png" id="2_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://bgtyn6j650lic" path="res://main_character.tscn" id="3_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://bggbtxuj8iogw" path="res://scenes/item.tscn" id="4_jyhfs"]
+[ext_resource type="Script" uid="uid://bnxt2n167gmpx" path="res://scenes/game_manager.gd" id="5_tbgi4"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1bvp3"]
+texture = ExtResource("2_jyhfs")
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+6:0/0 = 0
+6:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:0/0 = 0
+7:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:0/0 = 0
+8:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:0/0 = 0
+9:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:0/0 = 0
+10:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:0/0 = 0
+13:0/0 = 0
+14:0/0 = 0
+15:0/0 = 0
+17:0/0 = 0
+18:0/0 = 0
+19:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+2:1/0 = 0
+3:1/0 = 0
+4:1/0 = 0
+6:1/0 = 0
+6:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:1/0 = 0
+7:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:1/0 = 0
+8:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+9:1/0 = 0
+9:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+10:1/0 = 0
+10:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+12:1/0 = 0
+13:1/0 = 0
+14:1/0 = 0
+15:1/0 = 0
+17:1/0 = 0
+17:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+18:1/0 = 0
+18:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+19:1/0 = 0
+19:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+0:2/0 = 0
+1:2/0 = 0
+2:2/0 = 0
+6:2/0 = 0
+6:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+7:2/0 = 0
+7:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+8:2/0 = 0
+8:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
+13:2/0 = 0
+14:2/0 = 0
+15:2/0 = 0
+17:2/0 = 0
+18:2/0 = 0
+19:2/0 = 0
+0:4/0 = 0
+1:4/0 = 0
+2:4/0 = 0
+3:4/0 = 0
+4:4/0 = 0
+6:4/0 = 0
+7:4/0 = 0
+8:4/0 = 0
+9:4/0 = 0
+10:4/0 = 0
+12:4/0 = 0
+13:4/0 = 0
+14:4/0 = 0
+15:4/0 = 0
+17:4/0 = 0
+18:4/0 = 0
+19:4/0 = 0
+20:4/0 = 0
+21:4/0 = 0
+0:5/0 = 0
+1:5/0 = 0
+2:5/0 = 0
+3:5/0 = 0
+4:5/0 = 0
+6:5/0 = 0
+7:5/0 = 0
+8:5/0 = 0
+9:5/0 = 0
+10:5/0 = 0
+12:5/0 = 0
+13:5/0 = 0
+14:5/0 = 0
+15:5/0 = 0
+17:5/0 = 0
+18:5/0 = 0
+19:5/0 = 0
+20:5/0 = 0
+21:5/0 = 0
+0:6/0 = 0
+1:6/0 = 0
+2:6/0 = 0
+6:6/0 = 0
+7:6/0 = 0
+8:6/0 = 0
+13:6/0 = 0
+14:6/0 = 0
+15:6/0 = 0
+17:6/0 = 0
+18:6/0 = 0
+19:6/0 = 0
+0:8/0 = 0
+1:8/0 = 0
+2:8/0 = 0
+3:8/0 = 0
+4:8/0 = 0
+6:8/0 = 0
+7:8/0 = 0
+8:8/0 = 0
+9:8/0 = 0
+10:8/0 = 0
+12:8/0 = 0
+13:8/0 = 0
+14:8/0 = 0
+15:8/0 = 0
+17:8/0 = 0
+18:8/0 = 0
+19:8/0 = 0
+20:8/0 = 0
+0:9/0 = 0
+1:9/0 = 0
+2:9/0 = 0
+3:9/0 = 0
+4:9/0 = 0
+6:9/0 = 0
+7:9/0 = 0
+8:9/0 = 0
+9:9/0 = 0
+10:9/0 = 0
+12:9/0 = 0
+13:9/0 = 0
+14:9/0 = 0
+15:9/0 = 0
+17:9/0 = 0
+18:9/0 = 0
+19:9/0 = 0
+20:9/0 = 0
+0:10/0 = 0
+1:10/0 = 0
+2:10/0 = 0
+6:10/0 = 0
+7:10/0 = 0
+8:10/0 = 0
+13:10/0 = 0
+14:10/0 = 0
+15:10/0 = 0
+18:10/0 = 0
+19:10/0 = 0
+20:10/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_lquwl"]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_1bvp3")
+
+[node name="Node" type="Node"]
+
+[node name="SceneObjects" type="Node" parent="."]
+
+[node name="Background" type="TextureRect" parent="SceneObjects"]
+texture_filter = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 1345.0
+offset_bottom = -27.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_sugp2")
+stretch_mode = 1
+
+[node name="Tilemap" type="TileMapLayer" parent="SceneObjects"]
+texture_filter = 1
+use_parent_material = true
+position = Vector2(0, 1)
+scale = Vector2(3, 3)
+tile_map_data = PackedByteArray("AAAAAAwAAAAHAAAAAAABAAwAAAAHAAAAAAACAAwAAAAHAAAAAAADAAwAAAAHAAAAAAAEAAwAAAAHAAAAAAAFAAwAAAAGAAEAAAAGAAwAAAAHAAEAAAAHAAwAAAAIAAEAAAAIAAwAAAAHAAAAAAAJAAwAAAAHAAAAAAAKAAwAAAAHAAAAAAALAAwAAAAHAAAAAAAMAAwAAAAHAAAAAAANAAwAAAAHAAAAAAAOAAwAAAAHAAAAAAAPAAwAAAAHAAAAAAAQAAwAAAAHAAAAAAARAAwAAAAHAAAAAAASAAwAAAAHAAAAAAATAAwAAAAHAAAAAAAUAAwAAAAHAAAAAAAVAAwAAAAHAAAAAAAWAAwAAAAHAAAAAAAXAAwAAAAHAAAAAAAAAAUAAAAHAAEAAAABAAUAAAAJAAEAAAABAAYAAAAHAAEAAAABAAcAAAAHAAEAAAABAAgAAAAHAAEAAAABAAkAAAAKAAEAAAABAAoAAAAHAAEAAAABAAsAAAAHAAEAAAAAAAsAAAAHAAEAAAAAAAoAAAAHAAEAAAAAAAkAAAAHAAAAAAAAAAgAAAAHAAEAAAAAAAcAAAAHAAEAAAAAAAYAAAAHAAEAAAAAAAQAAAAHAAAAAAABAAQAAAAIAAAAAAACAAUAAAAHAAAAAAACAAYAAAAHAAEAAAACAAcAAAAHAAEAAAADAAUAAAAIAAAAAAADAAYAAAAIAAEAAAADAAcAAAAIAAIAAAACAAgAAAAIAAEAAAACAAkAAAAIAAEAAAACAAoAAAAIAAEAAAACAAsAAAAIAAEAAAAFAAsAAAAGAAAAAAAGAAsAAAAHAAAAAAAHAAsAAAAIAAAAAAAJAAoAAAAGAAAAAAAJAAsAAAAGAAEAAAAKAAoAAAAHAAAAAAAKAAsAAAAHAAEAAAALAAoAAAAIAAAAAAALAAsAAAAIAAEAAAAOAAoAAAAGAAAAAAAOAAsAAAAGAAEAAAAPAAoAAAAHAAAAAAAPAAsAAAAHAAEAAAAQAAoAAAAIAAAAAAAQAAsAAAAIAAEAAAALAAUAAAAGAAAAAAALAAYAAAAGAAIAAAAMAAUAAAAHAAAAAAAMAAYAAAAHAAIAAAANAAUAAAAIAAAAAAANAAYAAAAIAAIAAAAHAAUAAAAGAAAAAAAHAAYAAAAGAAIAAAAIAAUAAAAIAAAAAAAIAAYAAAAIAAIAAAARAAcAAAAIAAIAAAAQAAcAAAAGAAIAAAAQAAYAAAAGAAAAAAARAAYAAAAIAAAAAAAUAAgAAAAGAAAAAAAUAAkAAAAGAAEAAAAVAAgAAAAHAAAAAAAVAAkAAAAHAAEAAAAUAAoAAAAGAAEAAAAUAAsAAAAGAAEAAAAVAAoAAAAHAAEAAAAVAAsAAAAHAAEAAAAWAAkAAAAHAAEAAAAWAAoAAAAJAAEAAAAXAAoAAAAHAAAAAAAXAAsAAAAHAAEAAAAWAAsAAAAHAAEAAAAXAAkAAAAHAAEAAAAWAAgAAAAHAAAAAAAMAAoAAAARAAEAAAANAAoAAAATAAEAAAAKAAUAAAATAAEAAAAJAAUAAAARAAEAAAD//wAAAAAIAAEAAAD//wEAAAAIAAEAAAD//wIAAAAIAAEAAAD//wMAAAAIAAEAAAD//wQAAAAIAAEAAAD//wUAAAAIAAEAAAD//wYAAAAIAAEAAAD//wcAAAAIAAEAAAD//wgAAAAIAAEAAAD//wkAAAAIAAEAAAD//woAAAAIAAEAAAD//wsAAAAIAAEAAAD//wwAAAAIAAEAAAAYAP//AAAHAAEAAAAYAAwAAAAHAAAAAAD/////AAAHAAEAAAAAAP//AAAHAAIAAAABAP//AAAHAAIAAAACAP//AAAHAAIAAAADAP//AAAHAAIAAAAEAP//AAAHAAIAAAAFAP//AAAHAAIAAAAGAP//AAAHAAIAAAAHAP//AAAHAAIAAAAIAP//AAAHAAIAAAAJAP//AAAHAAIAAAAKAP//AAAHAAIAAAALAP//AAAHAAIAAAAMAP//AAAHAAIAAAANAP//AAAHAAIAAAAOAP//AAAHAAIAAAAPAP//AAAHAAIAAAAQAP//AAAHAAIAAAARAP//AAAHAAIAAAASAP//AAAHAAIAAAATAP//AAAHAAIAAAAUAP//AAAHAAIAAAAVAP//AAAHAAIAAAAWAP//AAAHAAIAAAAXAP//AAAHAAIAAAAZAP//AAAHAAIAAAAaAP//AAAHAAIAAAAbAP//AAAHAAIAAAAcAP//AAAHAAIAAAAdAP//AAAHAAIAAAAeAP//AAAHAAIAAAAfAP//AAAHAAIAAAAgAP//AAAHAAIAAAAhAP//AAAHAAIAAAAiAP//AAAHAAIAAAAjAP//AAAHAAIAAAAkAP//AAAHAAIAAAAlAP//AAAHAAIAAAAmAP//AAAHAAIAAAAnAP//AAAHAAIAAAAoAP//AAAHAAIAAAApAP//AAAHAAIAAAAqAP//AAAHAAIAAAArAP//AAAHAAIAAAAsAP//AAAHAAIAAAAtAP//AAAHAAIAAAAuAP//AAAHAAIAAAAvAP//AAAHAAIAAAAwAP//AAAHAAIAAAAxAP//AAAHAAIAAAAyAP//AAAHAAIAAAAzAP//AAAHAAIAAAA0AP//AAAGAAEAAAAaAAwAAAAHAAAAAAAZAAwAAAAHAAAAAAAbAAwAAAAIAAAAAAApAAwAAAAHAAAAAAAqAAwAAAAHAAAAAAArAAwAAAAHAAAAAAAsAAwAAAAHAAAAAAAtAAwAAAAHAAAAAAAuAAwAAAAHAAAAAAAvAAwAAAAHAAAAAAAwAAwAAAAHAAAAAAAxAAwAAAAHAAAAAAAyAAwAAAAHAAAAAAAzAAwAAAAHAAAAAAA0AAAAAAAGAAEAAAA0AAEAAAAGAAEAAAA0AAIAAAAGAAEAAAA0AAMAAAAGAAEAAAA0AAQAAAAGAAEAAAA0AAUAAAAGAAEAAAA0AAYAAAAGAAEAAAA0AAcAAAAGAAEAAAA0AAgAAAAGAAEAAAA0AAkAAAAGAAEAAAA0AAoAAAAGAAEAAAA0AAsAAAAGAAEAAAA0AAwAAAAGAAEAAAAXAAgAAAAKAAEAAAAYAAoAAAAHAAAAAAAYAAkAAAAIAAEAAAAXAAYAAAAGAAAAAAAXAAcAAAAGAAEAAAAYAAYAAAAIAAAAAAAYAAcAAAAIAAEAAAAYAAgAAAAIAAEAAAAYAAsAAAAHAAEAAAAZAAoAAAAIAAAAAAAZAAsAAAAIAAEAAAAZAAMAAAAGAAAAAAAaAAMAAAAHAAAAAAAbAAMAAAAIAAAAAAAdAAMAAAARAAAAAAAeAAMAAAASAAAAAAAfAAMAAAATAAAAAAAhAAMAAAARAAAAAAAiAAMAAAASAAAAAAAjAAMAAAATAAAAAAAlAAMAAAARAAAAAAAmAAMAAAASAAAAAAAnAAMAAAATAAAAAAAoAAwAAAAGAAAAAAAsAAYAAAAGAAAAAAAtAAYAAAAHAAAAAAAuAAYAAAAIAAAAAAAsAAcAAAAGAAEAAAAtAAcAAAAHAAEAAAAuAAcAAAAIAAEAAAAsAAgAAAAGAAEAAAAtAAgAAAAHAAEAAAAuAAgAAAAIAAEAAAAsAAkAAAAGAAEAAAAtAAkAAAAHAAEAAAAuAAkAAAAIAAEAAAAsAAoAAAAGAAEAAAAtAAoAAAAHAAEAAAAuAAoAAAAJAAEAAAAsAAsAAAAGAAEAAAAtAAsAAAAHAAEAAAAuAAsAAAAHAAEAAAAvAAoAAAAHAAAAAAAvAAsAAAAHAAEAAAAwAAoAAAAIAAAAAAAwAAsAAAAIAAEAAAAxAAcAAAAGAAAAAAAyAAcAAAAHAAAAAAAzAAcAAAAIAAAAAAAxAAgAAAAGAAIAAAAzAAgAAAAIAAIAAAAyAAgAAAAHAAIAAAAZAAQAAAAGAAIAAAAaAAQAAAAHAAIAAAAbAAQAAAAIAAIAAAAqAAMAAAAHAAAAAAAqAAQAAAAHAAIAAAArAAMAAAAIAAAAAAArAAQAAAAIAAIAAAApAAMAAAAGAAAAAAApAAQAAAAGAAIAAAA=")
+tile_set = SubResource("TileSet_lquwl")
+
+[node name="CharacterBody2D" parent="SceneObjects" instance=ExtResource("3_tbgi4")]
+position = Vector2(112, 512)
+scale = Vector2(1, 1)
+
+[node name="Camera2D" type="Camera2D" parent="SceneObjects/CharacterBody2D"]
+position = Vector2(0, -2)
+position_smoothing_enabled = true
+
+[node name="Collectables group" type="Node" parent="SceneObjects"]
+
+[node name="Collectable" parent="SceneObjects/Collectables group" instance=ExtResource("4_jyhfs")]
+position = Vector2(12, -11)
+
+[node name="Collectable2" parent="SceneObjects/Collectables group" instance=ExtResource("4_jyhfs")]
+position = Vector2(274, 324)
+
+[node name="Collectable3" parent="SceneObjects/Collectables group" instance=ExtResource("4_jyhfs")]
+position = Vector2(346, 34)
+
+[node name="Collectable4" parent="SceneObjects/Collectables group" instance=ExtResource("4_jyhfs")]
+position = Vector2(773, 83)
+
+[node name="Collectable5" parent="SceneObjects/Collectables group" instance=ExtResource("4_jyhfs")]
+position = Vector2(710, 275)
+
+[node name="Collectable6" parent="SceneObjects/Collectables group" instance=ExtResource("4_jyhfs")]
+position = Vector2(1032, 179)
+
+[node name="GameManager" type="Node" parent="."]
+script = ExtResource("5_tbgi4")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="GameManager"]
+
+[node name="Panel" type="Panel" parent="GameManager/CanvasLayer"]
+offset_left = 19.0
+offset_top = 19.0
+offset_right = 355.0
+offset_bottom = 75.0
+
+[node name="Point" type="Label" parent="GameManager/CanvasLayer/Panel"]
+unique_name_in_owner = true
+offset_left = 16.0
+offset_top = 13.0
+offset_right = 323.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 20
+text = "Points: 0"
